@@ -260,3 +260,5 @@ h1, .half h2, .calm h2 { font-size: clamp(40px, 4.4vw, 68px); line-height: 1.06;
   .road nav { position: absolute; right: 24px; top: 14px; margin: 0; gap: 22px; } .road nav svg { width: 44px; } .road .tx { min-height: 12.4em; }
   .road.no .say2 { padding-right: 130px; } .road.no .chart { height: 300px; right: 12px; }
 }
+/* Close to a stop in the desert the ground is pale: the words and the pin are ink. */
+.land.sand .bt, .land.sand .pin { color: var(--ink); text-shadow: none; } .land.sand .pin b { text-shadow: none; } .land.sand .pin i, .land.sand .pin i::after { background: var(--ink); } .land.sand .bt button::before { border-color: var(--ink); } .land.sand .bt [aria-pressed="true"]::before, .land.sand .bt button:hover::before { background: var(--ink); }

@@ -29,7 +29,7 @@ export default function Land({ spots, dots = [], whole, left = [], what, far, al
           return e;
         });
         const show = (v: number) => {
-          now = v; const w = wide(), flat = v >= 0 && !!spots[v].close; if (map.getSource("dem")) map.setTerrain(flat ? null : { source: "dem", exaggeration: 1.5 });
+          now = v; box.current!.parentElement!.classList.toggle("sand", !!far && v >= 0); const w = wide(), flat = v >= 0 && !!spots[v].close; if (map.getSource("dem")) map.setTerrain(flat ? null : { source: "dem", exaggeration: 1.5 });
           if (v < 0) { const c = map.cameraForBounds(BOX, { padding: w ? { top: 60, bottom: 36, left: 60, right: 60 } : { top: whole ? 40 : 145 + 40 * (spots.length + 1), bottom: 40, left: 14, right: 14 } }); if (c) map.jumpTo({ center: c.center, zoom: c.zoom, pitch: 0, bearing: 0 }); }
           else map.jumpTo({ center: spots[v].at, zoom: (spots[v].zoom || 10.6) - (w ? 0 : 0.8), pitch: spots[v].close ? 0 : 46, bearing: 0, padding: { top: w ? 60 : 200, bottom: 0, left: 0, right: 0 } });
           if (!whole) marks.forEach((m, n) => m.classList.toggle("v", v === n || (v < 0 && spots.length === 1)));
