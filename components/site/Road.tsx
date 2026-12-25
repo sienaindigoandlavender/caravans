@@ -42,10 +42,11 @@ export default function Road() {
         m.addControl(new mb.AttributionControl({ compact: true }));
         m.on("style.load", () => {
           dress(m); m.setTerrain(null); m.setFog(null); m.removeLayer("m"); // only one line on this map, the road
+          m.addLayer({ id: "sand", type: "background", paint: { "background-color": "#e0bd8e", "background-opacity": 0.38 } });
           m.addSource("road", { type: "geojson", data: line(part(0, OUALATA)) }); m.addSource("round", { type: "geojson", data: line(part(OUALATA, LONG)) }); m.addSource("done", { type: "geojson", data: line(part(0, Math.max(0.5, km.current))) });
-          m.addLayer({ id: "road", type: "line", source: "road", paint: { "line-color": "#fff", "line-width": 1.2, "line-opacity": 0.75 } });
-          m.addLayer({ id: "round", type: "line", source: "round", layout: { "line-cap": "round" }, paint: { "line-color": "#fff", "line-width": 1.8, "line-dasharray": [0.1, 3.2] } });
-          m.addLayer({ id: "done", type: "line", source: "done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#fff", "line-width": 3 } });
+          m.addLayer({ id: "road", type: "line", source: "road", paint: { "line-color": "#1f2f66", "line-width": 1.2 } });
+          m.addLayer({ id: "round", type: "line", source: "round", layout: { "line-cap": "round" }, paint: { "line-color": "#1f2f66", "line-width": 1.8, "line-dasharray": [0.1, 3.2] } });
+          m.addLayer({ id: "done", type: "line", source: "done", layout: { "line-cap": "round", "line-join": "round" }, paint: { "line-color": "#1f2f66", "line-width": 3 } });
         });
         STEPS.forEach((x, i) => { if (!x.pin) return; const e = document.createElement("div"); e.className = "stopname"; e.innerHTML = "<b></b>"; e.firstElementChild!.textContent = x.pin; new mb.Marker({ element: e, anchor: "center" }).setLngLat(at(STOP_KM[i])).addTo(m); });
         let w = innerWidth; m.on("resize", () => { if ((innerWidth > 860) !== (w > 860)) m.jumpTo({ zoom: innerWidth > 860 ? 6.7 : 6.1 }); w = innerWidth; });
