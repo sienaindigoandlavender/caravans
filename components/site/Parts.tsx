@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { CONTACT, NIGHT, SAY, BASE } from "@/lib/site";
 import { find, small, type Item } from "@/lib/road";
+import { SISTERS } from "@/lib/sisters";
 
 export const Arrow = () => <svg width="46" height="18" viewBox="0 0 46 18" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 9h45M37 1l8 8-8 8" /></svg>;
 /** One picture the size of the screen, behind the bar, with a small title in the sky. The words are ink over a pale sky, white under water. */
@@ -30,6 +31,7 @@ export function Foot() {
       <div className="say">
         <nav><a href={CONTACT}>Contact</a><O /><a href="https://www.slowmorocco.com/journeys">Journeys</a></nav>
         <p>{SAY} It is curated by <a href="https://www.slowmorocco.com">Slow Morocco</a>, as part of its commitment to <a href="https://www.slowmorocco.com/morocco/responsible-travel">responsible travel</a>.</p>
+        <div className="sis"><h2>Our other cultural sites</h2><ul>{SISTERS.filter((s) => s.key !== "caravans").map((s) => <li key={s.key}><a href={s.url}>{s.en}</a></li>)}</ul></div>
         <p className="fine"><span>A Slow Morocco project. © 2026. All rights reserved.</span><span><Link href="/terms">Terms</Link><O /><Link href="/privacy">Privacy</Link><O /><Link href="/intellectual-property">Intellectual Property</Link><O /><Link href="/disclaimer">Disclaimer</Link></span></p>
       </div>
       <picture><source media="(max-width:860px)" srcSet="/p/night-t.webp" /><img src="/p/night-w.webp" alt={NIGHT} loading="lazy" /></picture>
