@@ -143,7 +143,7 @@ iframe.skiptranslate, .goog-te-banner-frame, .goog-te-spinner-pos, #goog-gt-tt, 
 .fine span { display: block; }
 .foot .o { display: inline-block; flex: none; width: 10px; height: 10px; border: 1px solid #fff; border-radius: 50%; }
 .fine .o { width: 6px; height: 6px; margin: 0 .75em; vertical-align: .08em; }
-.foot picture { display: block; margin-top: -15vw; }
+.foot picture { display: block; margin-top: max(-27vw, -375px); }
 .foot img { display: block; width: 100%; height: auto; -webkit-mask-image: linear-gradient(transparent, #000 22%); mask-image: linear-gradient(transparent, #000 22%); }
 @media (max-width: 860px) { .say { padding-top: 52px; } .foot picture { margin-top: -52vw; } }
 @media (prefers-reduced-motion: reduce) { .sheet, .sheet.on, .claw span, .big a, .top { transition: none; } .fr img { transform: none !important; } }
