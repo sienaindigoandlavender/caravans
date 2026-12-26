@@ -21,3 +21,4 @@ Text never light grey; square corners (true circles only); no visible scrollbars
 Before any change: list what else reads it, write it in `CHANGELOG.md` and in the Oud note "Changelog (never delete)".
 
 - The cultural sites (Jacqueline, 25 Dec 2026: "we built it into the footer across all website and we also place a banner on riaddisiena.com and slowmorocco.com - just above the footer"): the footer of every site lists the twenty cultural sites by subject, from `lib/sisters.ts`, the same file everywhere (master copy: sllow-morocco-1/lib/sisters.ts). A new cultural site joins the master, then every copy. The worlds (films and stories without a footer) are not in it. Spice Hanout stands alone and never carries it; Indigo & Lavender does not either (Mediterranean, not Morocco).
+- The other cultural sites are linked in the footer only, never in the menu (Jacqueline, 26 Dec 2026). `MORE` in `lib/site.ts` holds this site's own pages and Contact.
