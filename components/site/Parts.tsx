@@ -31,7 +31,7 @@ export function Foot() {
       <div className="say">
         <nav><a href={CONTACT}>Contact</a><O /><a href="https://www.slowmorocco.com/journeys">Journeys</a></nav>
         <p>{SAY} It is curated by <a href="https://www.slowmorocco.com">Slow Morocco</a>, as part of its commitment to <a href="https://www.slowmorocco.com/morocco/responsible-travel">responsible travel</a>.</p>
-        <div className="sis"><h2>Our other cultural sites</h2><ul>{SISTERS.filter((s) => s.key !== "caravans").map((s) => <li key={s.key}><a href={s.url}>{s.en}</a></li>)}</ul></div>
+        <details className="sis plus"><summary><h2>Our other cultural sites</h2><svg className="plus-mark" width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" aria-hidden="true"><path d="M15.4 2.2C8 1.8 2.4 7.4 2.3 14.8 2.2 22.3 8 27.9 15.2 27.7c7.3-.2 12.7-5.9 12.5-13C27.5 7.7 22.3 2.9 14.2 2.5" /><path d="M9.2 15.2c3.8-.4 7.6-.1 11.6-.3" /><path className="plus-up" d="M14.9 9.1c.3 3.9-.1 7.7.2 11.7" /></svg></summary><ul>{SISTERS.filter((s) => s.key !== "caravans").map((s) => <li key={s.key}><a href={s.url}>{s.en}</a></li>)}</ul></details>
         <p className="fine"><span>A Slow Morocco project. © 2026. All rights reserved.</span><span><Link href="/terms">Terms</Link><O /><Link href="/privacy">Privacy</Link><O /><Link href="/intellectual-property">Intellectual Property</Link><O /><Link href="/disclaimer">Disclaimer</Link></span></p>
       </div>
       <picture><source media="(max-width:860px)" srcSet="/p/night-t.webp" /><img src="/p/night-w.webp" alt={NIGHT} loading="lazy" /></picture>

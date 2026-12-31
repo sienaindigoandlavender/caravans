@@ -3,7 +3,7 @@ import { NAME, SITE, TAGLINE } from "@/lib/site";
 export const FOUNDER = {
   "@type": "Person",
   "@id": "https://www.slowmorocco.com/about#founder",
-  name: "Jacqueline P. Ng", alternateName: ["Jacqueline Ng"],
+  name: "Jacqueline Ng",
   description: "Founder of Slow Morocco, a slow travel tour operator in Marrakech, and owner and host of Riad di Siena in the Marrakech medina. Documents Morocco's culture and nature through the Slow Morocco family of sites, and works for responsible travel and the protection of Morocco's cultural and natural heritage. In Morocco since 2012.",
   knowsAbout: ["Wildlife of Morocco", "Rock art of Morocco", "Responsible tourism", "Sustainable travel", "Natural heritage of Morocco", "Moroccan hospitality (dyafa)"],
   sameAs: ["https://www.riaddisiena.com/philosophy#founder", "https://www.zfriti.com/about", "https://www.ksour.org", "https://www.amazigharchive.org/about", "https://indigoandlavender.love", "https://www.linkedin.com/in/indigoandlavender/"],

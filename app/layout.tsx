@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: TITLE, template: `%s, ${NAME}` },
   description: TAGLINE,
-  authors: [{ name: "Jacqueline P. Ng", url: "https://www.slowmorocco.com/about#founder" }],
+  authors: [{ name: "Jacqueline Ng", url: "https://www.slowmorocco.com/about#founder" }],
   publisher: "Slow Morocco",
   alternates: { canonical: "./" },
   openGraph: { type: "website", siteName: NAME, locale: "en_GB", title: NAME, description: TAGLINE, images: [OG] },
